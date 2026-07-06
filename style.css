@@ -1,0 +1,17 @@
+h3{
+    color:aqua;
+}
+button{
+    background-color:lightgreen;
+    color:white;
+    border:none;
+}
+#output{
+    font-weight:bold;
+    padding:5px;
+}
+form{
+    background-color:white;
+    width:50%;
+     border-radius:15px;
+}
